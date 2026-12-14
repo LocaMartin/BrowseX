@@ -12,15 +12,14 @@ BrowseX has no conventional launcher screen, homepage, address bar, search bar, 
 
 ```mermaid
 flowchart TD
-    A["Another Android app"]
-    -->|"User taps an HTTP or HTTPS link"|
-    B["Android ACTION_VIEW"]
-
+    A["Another Android app"] -->|"User taps an HTTP or HTTPS link"| B["Android ACTION_VIEW"]
     B --> C["BrowseX"]
     C --> D["Full-screen WebView"]
+    D -->|"Same-origin top-level navigation"| E["Requested website"]
 
-    D -->|"Same-origin top-level navigation"|
-    E["Requested website"]
+    style C fill:#2563eb,color:#ffffff,stroke:#1d4ed8
+    style D fill:#334155,color:#ffffff,stroke:#475569
+    style E fill:#15803d,color:#ffffff,stroke:#166534
 ```
 
 <img src="LocaMartin-BrowseX-diagram.png" />
