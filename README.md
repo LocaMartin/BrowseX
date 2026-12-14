@@ -10,6 +10,8 @@ BrowseX has no conventional launcher screen, homepage, address bar, search bar, 
 
 ## Concept
 
+> Application workflow diagram:
+
 ```mermaid
 flowchart TD
     A["Another Android app"] -->|"User taps an HTTP or HTTPS link"| B["Android ACTION_VIEW"]
@@ -21,6 +23,7 @@ flowchart TD
     style D fill:#334155,color:#ffffff,stroke:#475569
     style E fill:#15803d,color:#ffffff,stroke:#166534
 ```
+> Architecture Diagram
 
 <img src="LocaMartin-BrowseX-diagram.png" />
 
