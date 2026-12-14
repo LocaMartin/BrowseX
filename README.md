@@ -10,21 +10,20 @@ BrowseX has no conventional launcher screen, homepage, address bar, search bar, 
 
 ## Concept
 
-```text
-Another Android app
-        |
-        | User taps an HTTP(S) link
-        v
- Android ACTION_VIEW
-        |
-        v
-      BrowseX
-  Full-screen WebView
-        |
-        | Same-origin top-level navigation
-        v
-   Requested website
+```mermaid
+flowchart TD
+    A["Another Android app"]
+    -->|"User taps an HTTP or HTTPS link"|
+    B["Android ACTION_VIEW"]
+
+    B --> C["BrowseX"]
+    C --> D["Full-screen WebView"]
+
+    D -->|"Same-origin top-level navigation"|
+    E["Requested website"]
 ```
+
+<img src="LocaMartin-BrowseX-diagram.png" />
 
 ## Features
 
