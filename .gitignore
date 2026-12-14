@@ -1,0 +1,25 @@
+# Gradle
+.gradle/
+**/build/
+.kotlin/
+
+# Local configuration
+local.properties
+.idea/
+*.iml
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+
+# Native build outputs
+.cxx/
+.externalNativeBuild/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
